@@ -1,26 +1,41 @@
 # Startup Ops • Bitcoin & Payments • AI • Emerging Markets
 
-Senior **Nuxt** and **Astro** (frontend) and **Nitro** (backend) fullstack developer.  
-I'm also fluent with Dart/Flutter and Lua/Kong/Lapis stacks.  
-With AI agents I work with any language and framework, with merged PR in well known open source projects.  
-Deeply involved in BTCPay Server and non-custodial payment systems.  
+**Senior fullstack developer** focused on PWAs and mobile apps, with a privacy- and security-first mindset.
 
----
+## Stack
+| Layer | Tech |
+| --- | --- |
+| Frontend | Node.js, Nuxt (Vue), Nitro.js, Nuxt Content (Markdown/YAML) |
+| Backend | Dart, PostgreSQL, CouchDB, C#/.NET, Lua (Kong, Lapis) |
+| Mobile | Flutter, React Native |
+| Tooling | Git, Docker, deployment platforms |
 
-Solopreneur at [2449989](https://github.com/2449989) [temprary pseudobrand]
+## Experience
+- Bitcoin & payments: BTCPay Server contributor (AI-driven PRs in C#/.NET and JS/Vue), plus mempool.space and OpenTimestamps.
+- Built the Dart and PostgreSQL backend of a self-custodial Bitcoin on-chain/Lightning payment processor  and partecipated in the Flutter frontend dashboard, a project featured by the BTCPay Server devs for tts merchants wide adoption.  
+- Operations: 10+ years in Bitcoin ops (compliance, fraud, technical support), from a 4-person team through LocalBitcoins' 85+ multinational shutdown; co-signed cold-to-hot multisig refills (~500 BTC per batch, 2–3 continents) under social-engineering attacks.
+- AI: led operations at Peach Bitcoin — optimized docs from Proton/Zammad/Telegram; with early local coding agents, modernized an inherited legacy codebase (site + frontend/server/multisig logic: signatures, hashes, crypto identifiers), debugging, fixing, and merging PRs.
 
-I am founded with the core mission of restoring sovereignty to your entrepreneurship, handing back the keys that safeguard your wealth and expertise. 
+## Security & privacy
+Encrypted disks, Linux for 15 years, Cryptomator, YubiKey (PGP + FIDO/U2F), open-source BTC wallet.
 
-I do not ask you to abandon traditional financial rails or the computing power of commercial artificial intelligence.
+## 2449989 (solopreneur, since 2018)
+Solopreneur at [2449989](https://github.com/2449989) (temporary naming placeholder) — a Bitcoin self-custody veteran applying the same principles to AI and communications, without losing touch with everyday users.
 
-I integrate them into your ecosystem while neutralizing their dependency and extractive nature. 
+### Payments
+Self-custodial, P2P local-fiat payments where merchants always receive BTC — no central point of failure. Integrated with RoboSats and Mostro.
 
-Through open protocols like blockchain and local orchestrations of LLM models, we channel global payments and knowledge streams directly into self-custody tools under your exclusive control.  
+### AI & communications
+AI-driven, blockchain-integrated and PGP granual sharing and (Gitimechained¨(?) multirail framework customnly opinioned for verticals started with real estate devlopers in Paraguay and evolving with mid size tech startups.  
 
-2449989 orchestrates these sovereign solutions without ever putting itself in a position to access your funds or your knowledge.  
+MIT repos opening soon on the org page.
 
----
+## Formerly
+- [LocalBitcoins](https://localbitcoins.com)
+- [Bitcoin People](https://bitcoinpeople.it/en)
+- [Peach Bitcoin](https://peachbitcoin.com)
 
-Formerly: [Locabitcoins](https://localbitcoins.com), [Bitcoin People](https://bitcoinpeople.it/en), [Peach Bitcoin](https://peachbitcoin.com).  
+*Since 2014.* Previously RYA Yachtmaster Ocean, Yacht Surveyor, and Owner's Project Manager (OPM).
 
-*Since 2014*, previosly RYA Ocean Yachtmaster.  
+
+
